@@ -7,3 +7,9 @@ Midias que a Ana (agente SDR Eco Smart) envia no WhatsApp. O n8n le `catalogo_mi
 
 Fora do repo de proposito: COF (confidencial, so apos reuniao), investimento 88k locadas (modelo fora do escopo), video do franqueado (pendente).
 Substituir `{{BASE_URL}}` do catalogo pela URL raw: `https://raw.githubusercontent.com/<org>/eco-smart-midias/main`
+
+## Novos (02/12/2026, refatoração no template · DEV-730)
+- `imagens/loja-eco-smart.jpg`: imagem da loja, vai antes do texto de abertura
+- `audios/ana-abertura-1-apos-confirmar.ogg`: áudio 1 da Ana Paula, sai depois que o lead confirma o interesse
+- `audios/ana-abertura-2-pede-cidade.ogg`: áudio 2 da Ana Paula, sai depois do detalhamento e pergunta a cidade
+Staging lê esta branch. Em prod, só depois do merge na main (M3).
