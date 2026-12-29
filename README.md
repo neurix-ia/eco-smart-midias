@@ -14,3 +14,4 @@ Substituir `{{BASE_URL}}` do catalogo pela URL raw: `https://raw.githubuserconte
 - `audios/ana-abertura-2-pede-cidade.ogg`: áudio 2 da Ana Paula, sai depois do detalhamento e pergunta a cidade
 Staging lê esta branch. Em prod, só depois do merge na main (M3).
 - `videos/franqueados-alexandre-whatsapp.mp4`: o mesmo vídeo comprimido para 11,6 MB (o original tem 22 MB, acima do limite de 16 MB do WhatsApp). Mesma duração (2 min 01 s), 572x714.
+- `videos/loja-lavras-guarulhos.mp4`: inauguração da loja de Lavras, em Guarulhos (33 s, 6,7 MB). 4º toque da cadência (N1), no lugar de `ceo-eco-smart.mp4`.
